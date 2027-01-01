@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "updated": "2027-01-01",
+  "packages": {
+    "ffi": {
+      "files": [
+        {
+          "name": "Assembly-CSharp-patch.bytes",
+          "url": "https://raw.githubusercontent.com/OdishaHacker/rick-proxy-files/main/ffi/Assembly-CSharp-patch.bytes",
+          "sha256": "5fe53ac27c2ce1e6a74a91c97eaf1c8520721f4fda0a44c9e6e6e775eac038dd",
+          "size": 200489
+        },
+        {
+          "name": "vqcfg.bin",
+          "url": "https://raw.githubusercontent.com/OdishaHacker/rick-proxy-files/main/ffi/vqcfg.bin",
+          "sha256": "ef115a0e0c15cdc41958ca46b5b14b456115f4baec5e3ca68599d2a8f435e3b8",
+          "size": 768
+        },
+        {
+          "name": "localConfig.json",
+          "url": "https://raw.githubusercontent.com/OdishaHacker/rick-proxy-files/main/ffi/localConfig.json",
+          "sha256": "3e5c4915bb8c0718aa6fbb8143cf954ff32221f9c0ef0b9d83fd0b1fc1c95535",
+          "size": 22
+        }
+      ]
+    },
+    "freefiremax": {
+      "files": [
+        {
+          "name": "Assembly-CSharp-patch.bytes",
+          "url": "https://raw.githubusercontent.com/OdishaHacker/rick-proxy-files/main/freefiremax/Assembly-CSharp-patch.bytes",
+          "sha256": "5fe53ac27c2ce1e6a74a91c97eaf1c8520721f4fda0a44c9e6e6e775eac038dd",
+          "size": 200489
+        },
+        {
+          "name": "vqcfg.bin",
+          "url": "https://raw.githubusercontent.com/OdishaHacker/rick-proxy-files/main/freefiremax/vqcfg.bin",
+          "sha256": "ef115a0e0c15cdc41958ca46b5b14b456115f4baec5e3ca68599d2a8f435e3b8",
+          "size": 768
+        },
+        {
+          "name": "localConfig.json",
+          "url": "https://raw.githubusercontent.com/OdishaHacker/rick-proxy-files/main/freefiremax/localConfig.json",
+          "sha256": "3e5c4915bb8c0718aa6fbb8143cf954ff32221f9c0ef0b9d83fd0b1fc1c95535",
+          "size": 22
+        }
+      ]
+    },
+    "freefireth": {
+      "files": [
+        {
+          "name": "Assembly-CSharp-patch.bytes",
+          "url": "https://raw.githubusercontent.com/OdishaHacker/rick-proxy-files/main/freefireth/Assembly-CSharp-patch.bytes",
+          "sha256": "5fe53ac27c2ce1e6a74a91c97eaf1c8520721f4fda0a44c9e6e6e775eac038dd",
+          "size": 200489
+        },
+        {
+          "name": "vqcfg.bin",
+          "url": "https://raw.githubusercontent.com/OdishaHacker/rick-proxy-files/main/freefireth/vqcfg.bin",
+          "sha256": "ef115a0e0c15cdc41958ca46b5b14b456115f4baec5e3ca68599d2a8f435e3b8",
+          "size": 768
+        },
+        {
+          "name": "localConfig.json",
+          "url": "https://raw.githubusercontent.com/OdishaHacker/rick-proxy-files/main/freefireth/localConfig.json",
+          "sha256": "3e5c4915bb8c0718aa6fbb8143cf954ff32221f9c0ef0b9d83fd0b1fc1c95535",
+          "size": 22
+        }
+      ]
+    }
+  }
+}
