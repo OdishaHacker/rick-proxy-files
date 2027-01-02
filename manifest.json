@@ -29,8 +29,8 @@
         {
           "name": "Assembly-CSharp-patch.bytes",
           "url": "https://raw.githubusercontent.com/OdishaHacker/rick-proxy-files/main/freefiremax/Assembly-CSharp-patch.bytes",
-          "sha256": "PENDING_FFM_OB56_CUSTOM_PATCH",
-          "size": 0
+          "sha256": "5fe53ac27c2ce1e6a74a91c97eaf1c8520721f4fda0a44c9e6e6e775eac038dd",
+          "size": 200489
         },
         {
           "name": "vqcfg.bin",
