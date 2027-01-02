@@ -1,14 +1,14 @@
 {
-  "version": 1,
-  "updated": "2027-01-01",
+  "version": 2,
+  "updated": "2027-01-02",
   "packages": {
     "ffi": {
       "files": [
         {
           "name": "Assembly-CSharp-patch.bytes",
           "url": "https://raw.githubusercontent.com/OdishaHacker/rick-proxy-files/main/ffi/Assembly-CSharp-patch.bytes",
-          "sha256": "5fe53ac27c2ce1e6a74a91c97eaf1c8520721f4fda0a44c9e6e6e775eac038dd",
-          "size": 200489
+          "sha256": "2ae91cb1bcdf4389b47bc93b63b69316e58750a539dec11a90229badbd4f316c",
+          "size": 70136
         },
         {
           "name": "vqcfg.bin",
@@ -29,8 +29,8 @@
         {
           "name": "Assembly-CSharp-patch.bytes",
           "url": "https://raw.githubusercontent.com/OdishaHacker/rick-proxy-files/main/freefiremax/Assembly-CSharp-patch.bytes",
-          "sha256": "5fe53ac27c2ce1e6a74a91c97eaf1c8520721f4fda0a44c9e6e6e775eac038dd",
-          "size": 200489
+          "sha256": "PENDING_FFM_OB56_CUSTOM_PATCH",
+          "size": 0
         },
         {
           "name": "vqcfg.bin",
